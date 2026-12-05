@@ -41,6 +41,7 @@ task10-11/
 │   ├── db.js
 │   ├── server.js
 │   ├── validation.js
+│   ├── package-lock.json
 │   └── package.json
 └── client/
     ├── index.html
