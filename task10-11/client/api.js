@@ -18,8 +18,6 @@ async function request(endpoint, options = {}) {
     return data;
 }
 
-// Categories
-
 export async function getCategories() {
     return request('/categories');
 }
@@ -30,8 +28,6 @@ export async function createCategory(category) {
         body: JSON.stringify(category)
     });
 }
-
-// Transactions
 
 export async function getTransactions(filters = {}) {
     const params = new URLSearchParams();

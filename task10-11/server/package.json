@@ -1,8 +1,8 @@
 {
-  "name": "zen-money-server",
+  "name": "money-tracker-server",
   "version": "1.0.0",
   "private": true,
-  "description": "Backend for lab 10: Zen-Money",
+  "description": "Money Tracker backend",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
