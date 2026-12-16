@@ -16,7 +16,7 @@ const SORT_OPTIONS = [
   { value: 'alphabet', label: 'Alphabetical (A–Z)' },
 ];
 
-function readTodosFromStorage() {
+export function readTodosFromStorage() {
   try {
     const savedTodos = localStorage.getItem(STORAGE_KEY);
     if (!savedTodos) return [];
