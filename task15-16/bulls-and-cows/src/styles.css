@@ -1,0 +1,25 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background:
+        radial-gradient(900px 500px at 10% -10%, rgba(245, 197, 66, 0.35), transparent 60%),
+        radial-gradient(700px 500px at 90% 5%, rgba(232, 167, 18, 0.18), transparent 60%),
+        linear-gradient(180deg, #fdf6e3 0%, #f7e8b0 100%);
+    color: #2b2418;
+    min-height: 100vh;
+}
+
+app-root {
+    display: block;
+    min-height: 100vh;
+}
